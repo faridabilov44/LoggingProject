@@ -10,8 +10,8 @@ public class Main {
         RiskCheck riskCheck = new RiskCheck(87, "APPROVED");
         Processing<RiskCheck> riskCheckProcessing = new Processing<RiskCheck>();
         riskCheckProcessing.log(riskCheck);
-        UserLogin userLogin = new UserLogin(101, "SUCCESS");
-        Processing<UserLogin> userLoginProcessing = new Processing<UserLogin>();
-        userLoginProcessing.log(userLogin);
+//        UserLogin userLogin = new UserLogin(101, "SUCCESS");
+//        Processing<UserLogin> userLoginProcessing = new Processing<UserLogin>();
+//        userLoginProcessing.log(userLogin);
     }
 }
